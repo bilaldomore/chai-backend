@@ -9,6 +9,12 @@ dotenv.config({
 
 
 connectDB()
+.then()
+.catch((erro) => {
+console.log("MongoDB connection failed !!!",error);
+
+}
+)
 
 
 
